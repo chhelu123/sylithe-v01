@@ -1,0 +1,3 @@
+# Sylithe Frontend
+
+Sylithe — Carbon Intelligence Platform.
