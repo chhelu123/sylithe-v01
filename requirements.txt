@@ -1,0 +1,9 @@
+flask
+flask-cors
+pymongo[srv]
+sendgrid
+python-dotenv
+gunicorn
+bcrypt
+PyJWT
+requests
